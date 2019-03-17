@@ -1,5 +1,5 @@
 - [Home](https://github.com/abdurmasood/Irregular-Heartbeat-Detection-using-ML/wiki)
-- [Model]()
+- [Classification]()
   - [Heartbeat Image Extraction]()
   - [Training]()
   - [Testing]()
