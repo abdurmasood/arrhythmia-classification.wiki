@@ -1,5 +1,5 @@
 - Home
 - Model
-   - Image Extraction
-   - Training
-   - Testing
+  - Image Extraction
+  - Training
+  - Testing
