@@ -1,2 +1,5 @@
-- yes
-  - yrdd
+- Home
+- Model
+ - Image Extraction
+ - Training
+ - Testing
