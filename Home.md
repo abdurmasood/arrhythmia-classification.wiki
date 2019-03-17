@@ -3,5 +3,5 @@ Before carrying on with the steps provided, make sure that you have all the depe
 
 The build can be broken down into three steps:
 1. [Heartbeat Image Extraction]()
-2. [Train Model]()
-3. [Test Model]()
+2. [Training]()
+3. [Testing]()
