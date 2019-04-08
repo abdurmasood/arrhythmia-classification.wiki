@@ -4,4 +4,4 @@ Before carrying on with the steps provided, make sure that you have all the depe
 The classification process can be broken down into three steps:
 1. [Heartbeat Image Extraction]()
 2. [Training]()
-3. [Testing]()
+3. [Testing](https://github.com/abdurmasood/Irregular-Heartbeat-Detection-using-ML/wiki/Testing)
