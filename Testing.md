@@ -1,0 +1,1 @@
+Testing occurs right after the training process finishes. The metrics used for testing are loss and accuracy alone.
