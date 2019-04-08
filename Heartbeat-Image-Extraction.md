@@ -2,4 +2,4 @@ In order to train the model, images need to be extracted from the signals. To do
 
 ```$ python3 extract_heartbeats.py ```
 
-This will save the extracted images in a directory named as ```beat_wr_dir```
+This will create a directory called ```beat_wr_dir``` and save the extracted images there. The time it takes to run this script depends on the computation power available.
